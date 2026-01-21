@@ -1,0 +1,227 @@
+body[data-theme="dark"] {
+    background-image: url("../images/jinx_bg_dark.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+body[data-theme="light"] {
+    background-image: url("../images/jinx_bg_light.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.user-stats {
+    display: flex;
+    flex-direction: column;
+    border-top: 3px solid black;
+    border-bottom: 3px solid black;
+    margin: 1rem 0;
+}
+
+.user-stats[data-theme="dark"] {
+    color: white;
+    background-color: rgba(61, 59, 59, 0.9);
+}
+
+.user-stats[data-theme="light"] {
+    color: black;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.user-stats-a {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 40% 50%;
+    grid-template-rows: 5rem 2rem;
+    justify-content: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid black;
+}
+
+.user-avatar {
+    width: 112px;
+    grid-row: 1/3;
+    justify-self: center;
+}
+
+.user-avatar>img {
+    width: 100%;
+}
+
+.user-name {
+    grid-column: 2/3;
+}
+
+.user-update {
+    grid-column: -2/-1;
+}
+
+.user-stats-b {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 40% 50%;
+    grid-template-rows: 3rem 2rem 2rem;
+    justify-content: center;
+    padding: 1rem 0;
+    border-top: 1px solid black;
+}
+
+.user-rank {
+    width: 135px;
+    grid-row: 1/4;
+    justify-self: center;
+}
+
+.user-rank>img {
+    width: 100%;
+}
+
+.user-lp {
+    grid-column: 2/3;
+}
+
+.user-winloss {
+    grid-column: 2/3;
+    grid-row: -3/-1;
+}
+
+.user-winloss>p {
+    margin: 0.5rem 0;
+}
+
+.user-history {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    background-color: rgba(61, 59, 59, 0.9);
+    padding-bottom: 2rem;
+}
+
+.user-history[data-theme="dark"] {
+    color: white;
+    background-color: rgba(61, 59, 59, 0.9);
+}
+
+.user-history[data-theme="light"] {
+    color: black;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.user-history>h1 {
+    width: 100%;
+    padding: 1rem;
+}
+
+.user-game {
+    display: grid;
+    width: 85%;
+    grid-template-columns: 25% 1fr 25%;
+    grid-template-rows: 2rem 2rem;
+    padding: 0.5rem 0.3rem;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.user-game.victory {
+    background-color: rgb(143, 196, 141);
+    border: 2px solid rgb(80, 131, 78);
+}
+
+.user-game.defeat {
+    background-color: rgb(196, 141, 141);
+    border: 2px solid rgb(158, 81, 81);
+}
+
+.user-game.remake {
+    background-color: rgb(156, 151, 151);
+    border: 2px solid rgb(107, 103, 103);
+}
+
+.user-champ {
+    grid-column: 1/2;
+    grid-row: 1/3;
+    justify-self: center;
+    width: 65px;
+    height: 65px;
+}
+
+.user-champ>img {
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+
+.game-outcome {
+    font-weight: bold;
+    grid-column: 2/3;
+}
+
+.game-mode {
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+
+.user-score {
+    grid-column: 3/4;
+    grid-row: 1/3;
+    align-self: center;
+    margin-left: auto;
+}
+
+@media(min-width:640px) {
+    .user-game {
+        padding: 0.5rem;
+    }
+
+    .user-stats {
+        flex-direction: row;
+    }
+
+    .user-stats-a {
+        border-right: 1px solid black;
+        border-bottom: none;
+    }
+
+    .user-stats-b {
+        border-left: 1px solid black;
+        border-top: none;
+    }
+}
+
+@media(min-width:840px) {
+    .user-stats {
+        margin: 1rem auto;
+        border: 3px solid black;
+        width: 75%;
+    }
+
+    .user-history {
+        width: 75%;
+        margin: auto;
+        border: 2px solid black;
+    }
+
+    .user-champ {
+        width: 70px;
+        height: 70px;
+    }
+
+    .user-score {
+        padding-right: 1rem;
+    }
+
+}
+
+@media(min-width:1280px) {
+    .user-stats {
+        max-width: 1000px;
+    }
+
+    .user-history {
+        max-width: 1000px;
+    }
+
+}

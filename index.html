@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StatChecker</title>
+    <script src="config.js" defer></script>
+    <script src="shared.js" defer></script>
+    <script src="main.js" defer></script>
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <nav>
+        <a href="#">StatChecker</a>
+        <img id="theme" src="/images/dark-light.png">
+    </nav>
+
+    <header>
+        <img src="">
+    </header>
+
+    <main>
+        <form>
+            <label for="user-search">Username:</label>
+            <input name="user-search" type="text" id="user-search" placeholder="Game name + #TAG">
+            <label for="region-select">Region:</label>
+            <select id="region-select">
+                <option value="EUNE">EUNE</option>
+                <option value="EUW">EUW</option>
+                <option value="NA">NA</option>
+                <option value="OCE">OCE</option>
+                <option value="KR">KR</option>
+                <option value="JP">JP</option>
+                <option value="RU">RU</option>
+                <option value="TR">TR</option>
+                <option value="BR">BR</option>
+            </select>
+            <button type="submit">Search</button>
+        </form>
+    </main>
+
+</body>
+
+</html>
